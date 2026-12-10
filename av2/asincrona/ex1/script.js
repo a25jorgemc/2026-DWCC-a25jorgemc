@@ -5,10 +5,10 @@ function escribirNumeros(desde, ata) {
         console.log(desde);
         desde++;
         if (desde == ata + 1) {
-            clearInterval(intervalo)
+            clearInterval(intervalo);
         }
     }, 1000)
 
 }
 
-escribirNumeros(5, 10)
+escribirNumeros(5, 10);

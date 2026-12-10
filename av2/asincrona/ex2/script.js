@@ -5,11 +5,11 @@ const botonParar = document.getElementById("stop");
 let intervalo;
 
 function cambiarCor() {
-    clearInterval(intervalo)
+    clearInterval(intervalo);
 
     intervalo = setInterval(() => {
         titulo.classList.toggle("azul");
-    }, 1000)
+    }, 1000);
 }
 
 function pararCambio() {

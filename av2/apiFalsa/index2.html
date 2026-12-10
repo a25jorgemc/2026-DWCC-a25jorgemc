@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarefas</title>
+    <style>
+        .pendiente {
+            color: red;
+        }
+
+        .completada {
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+    <form id="formulario">
+        <label for="tarefas">Escribe a tarefa: </label>
+        <input type="text" id="tarefas" name="tarefas">
+        <button type="button" id="botonEngadir">Engadir</button>
+    </form>
+    <h1>Tarefas: </h1>
+    <ul id="lista" class="pendiente"></ul>
+    <script src="script2.js" defer></script>
+</body>
+
+</html>

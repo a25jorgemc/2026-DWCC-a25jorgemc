@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random User Generator</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #8fcfb1;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .contedor {
+            background-color: white;
+            width: 100%;
+            max-width: 700px;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            color: #263d33;
+        }
+
+        .tituloBoton {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 15px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        button {
+            background-color: #398764;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 30px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        button:hover {
+            background-color: #2b6b4e;
+        }
+
+        .info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 35px;
+            margin-top: 35px;
+            padding-top: 30px;
+            border-top: 1px solid #e5e5e5;
+        }
+
+        .info img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #8fcfb1;
+            background-color: #f0f5f2;
+        }
+
+        .datos {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            min-width: 0;
+        }
+
+        .datos p {
+            margin: 0;
+            font-size: 15px;
+            font-weight: bold;
+            overflow-wrap: anywhere;
+        }
+
+        /* Responsive para móbiles */
+        @media (max-width: 600px) {
+            .contedor {
+                padding: 25px;
+            }
+
+            .info {
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            .info img {
+                width: 140px;
+                height: 140px;
+            }
+
+            .datos {
+                width: 100%;
+            }
+
+            h1 {
+                font-size: 23px;
+            }
+
+            button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contedor">
+        <div class="tituloBoton">
+            <h1>Random User Generator</h1>
+            <button>Generate user</button>
+            <p>Cargando...</p>
+        </div>
+        <div class="info">
+            <img src="" alt="imaxePersoa" id="imaxePersoa">
+
+            <div class="datos">
+                <p id="nome"></p>
+                <p id="correo"></p>
+                <p id="tlf"></p>
+                <p id="cidade"></p>
+                <p id="pais"></p>
+                <p id="idade"></p>
+            </div>
+        </div>
+
+    </div>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
