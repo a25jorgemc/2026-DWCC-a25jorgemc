@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coruña</title>
+    <style>
+        table,
+        td,
+        th,
+        tr {
+            padding: 0.5rem;
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+
+        .oculto {
+            display: none;
+        }
+
+        input {
+            margin-bottom: 1rem;
+        }
+
+        .marcado {
+            background-color: yellow;
+        }
+
+        td {
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <label for="buscador">Buscar por nome:</label>
+    <input type="text" id="buscador" name="buscador">
+    <p id="info"></p>
+    <table id="tabla">
+        <tr id="cabeceira">
+            <th>Nome</th>
+            <th>Número de habitantes</th>
+            <th>Superficie</th>
+            <th>Capital</th>
+        </tr>
+    </table>
+    <script src="script2.js" defer></script>
+</body>
+
+</html>
